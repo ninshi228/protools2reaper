@@ -1,0 +1,7 @@
+__pycache__/
+*.ptx
+*.ptf
+*.wav
+*.aif
+*.rpp
+*report.txt
